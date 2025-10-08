@@ -1,2 +1,1 @@
-# React-
-React with Redux
+This is a React Starter Project for use in Stephen Grider's courses on Udemy.
